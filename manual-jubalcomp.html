@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JubalComp manual</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="free">
+  <header class="site"><div class="wrap"></div></header>
+  
+    <main class="page wrap manual">
+      <h1>JubalComp manual</h1>
+      <p class="lead">A compressor for tracks, with Digital and Punch, presets, and optional shaping.</p>
+      <p>JubalComp is a compressor for tracks.</p>
+<h2>Models</h2>
+<ul>
+<li>Digital: a plain, exact compressor. Free ratio, attack and release. Knee from hard to 24 dB wide. RMS follows the average level. Auto makes Release slower when it stays loud.</li>
+<li>Punch: the curves of the API 2500. Three knees, and Old, which listens to the output. It follows average power, so drums need a lower threshold than on Digital.</li>
+<li>Bus and 33609 are not offered in new projects. Older projects that use them still open and sound as before.</li>
+</ul>
+<h2>Presets</h2>
+<ul>
+<li>Factory presets are starting points for tracks that peak around -6 dBFS. Turn Threshold until the gain reduction fits.</li>
+<li>Save your own from the preset menu. They are stored in Documents / Jubal Audio / JubalComp / Presets.</li>
+<li>A * after the name means something was changed.</li>
+</ul>
+<h2>Listening</h2>
+<ul>
+<li>Low cut keeps the lows out of what the compressor listens to. The sound itself keeps its lows.</li>
+<li>External: another track makes it compress. Choose that track as the sidechain in your DAW. Until then the button says No input.</li>
+</ul>
+<h2>Main controls</h2>
+<ul>
+<li>Threshold, Ratio, Attack, Release.</li>
+<li>Mix: 0% is the untouched input.</li>
+<li>Output makes up lost level. Auto makeup compares RMS, Peak or VU. Turning Output yourself switches Auto off.</li>
+<li>HQ works at four times the sample rate. Bypass turns processing off while the display keeps running.</li>
+</ul>
+<h2>Shaping</h2>
+<ul>
+<li>Off: only the compressor, sounding like 1.0.0.</li>
+<li>Shaper: Transient sets how much the start of a hit sticks out. Sustain turns the body up or down.</li>
+<li>Catcher stops peaks that are too quick for the compressor.</li>
+<li>Clipper rounds off what is still over the ceiling.</li>
+<li>With Shaping on, Output comes last, after Mix and the Clipper.</li>
+</ul>
+<p>The curve shows input against output. The history shows the last seconds of sound and the gain reduction.</p>
+<p>JubalComp is not made or endorsed by API, Solid State Logic or Neve. Their names only say which compressors inspired it.</p>
+<p>Right-click a control to open your DAW's menu for it, in DAWs that offer one.</p>
+      <p><a href="plugin-jubalcomp.html">Back to JubalComp</a></p>
+    </main>
+  
+  <footer class="site"><div class="wrap"></div></footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
