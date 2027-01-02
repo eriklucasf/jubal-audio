@@ -7,22 +7,51 @@
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body data-page="free">
-  <header class="site"><div class="wrap"></div></header>
+  <header class="site"><div class="wrap">
+    <a class="brand" href="index.html">JUBAL AUDIO</a>
+    <nav>
+      <a data-page="free" href="free.html" aria-current="page">Free</a>
+      <a data-page="install" href="install.html">Install</a>
+    </nav>
+  </div></header>
   
-    <main class="page wrap">
-      <h1>Microcycle <span style="color:var(--muted);font-size:0.6em">1.0.0</span></h1>
-      <p class="lead">A small oscilloscope that shows one cycle of a note.</p>
-      <div class="shot"><img src="img/microcycle.png" alt="Microcycle window"></div>
-      <ul><li>One cycle, starting where the fundamental rises through zero.</li><li>Show one cycle, or several in a row.</li><li>Fit fills the height of the screen. Freeze holds the picture.</li></ul>
-      <div class="actions">
-        <a class="btn" href="manual-microcycle.html">Manual</a>
-        <a class="btn secondary" href="downloads/Microcycle-1.0.0-Windows-Installer.zip">Windows installer</a>
-        <a class="btn secondary" href="downloads/Microcycle-1.0.0-macOS-Installer.zip">Mac installer</a>
-        <a class="btn secondary" href="free.html">Jubal Free pack</a>
+    <main class="page wrap plugin compact">
+      <div class="plugin-head">
+        <div>
+          <h1>Microcycle <span class="ver">1.0.0</span></h1>
+          <p class="lead">Single-cycle oscilloscope.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="downloads/Microcycle-1.0.0-Windows-Installer.zip">Windows</a>
+          <a class="btn" href="downloads/Microcycle-1.0.0-macOS-Installer.zip">Mac</a>
+        </div>
       </div>
+      <div class="plugin-body">
+      <div class="plugin-media"><div class="lead-shot"><figure class="clip"><div class="shot" style="--shot-w: 460px"><video autoplay muted loop playsinline poster="img/microcycle.png" aria-label="Microcycle window" width="460" height="250"><source src="img/microcycle.webm" type="video/webm"><source src="img/microcycle.mp4" type="video/mp4"></video><img class="still" src="img/microcycle.png" alt="Microcycle window" width="460" height="250"></div><figcaption class="caption">A note plays and the cycle locks.</figcaption></figure></div></div>
+      <div class="plugin-copy"><div class="copy"><p>Microcycle shows one cycle of a note, so you can see the shape of a waveform. The sound passes through untouched.</p></div>
+<div class="copy"><h2>The screen</h2>
+<ul>
+<li>The cycle starts where its fundamental rises through zero.</li>
+<li>Click the screen to freeze the picture.</li>
+</ul></div></div>
+    </div>
+    <section class="note-block side"><div class="copy"><h2>Controls</h2>
+<ul>
+<li>Cycles: how many cycles to show, one or several in a row. Drag, use the mouse wheel, or click to type.</li>
+<li>Source: on a stereo track, left and right added together, left only, or right only.</li>
+<li>Fit: on, the wave fills the height of the screen, however quiet it is. Off, the top and bottom lines are full scale (0 dBFS).</li>
+<li>Freeze: holds the picture. Clicking the screen does the same.</li>
+</ul></div><div class="clips"><figure class="clip"><div class="shot" style="--shot-w: 460px"><video autoplay muted loop playsinline poster="img/microcycle-cycles.png" aria-label="Microcycle window" width="460" height="250"><source src="img/microcycle-cycles.webm" type="video/webm"><source src="img/microcycle-cycles.mp4" type="video/mp4"></video><img class="still" src="img/microcycle-cycles.png" alt="Microcycle window" width="460" height="250"></div><figcaption class="caption">Cycles set to more than one period.</figcaption></figure></div></section>
     </main>
   
-  <footer class="site"><div class="wrap"></div></footer>
+  <footer class="site"><div class="wrap">
+    <nav>
+      <a href="changelog.html">Changelog</a>
+      <a href="credits.html">Credits</a>
+      <a href="contact.html">Contact</a>
+      <a href="eula.html">Licence</a>
+    </nav>
+  </div></footer>
   <script src="js/site.js"></script>
 </body>
 </html>

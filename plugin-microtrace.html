@@ -7,22 +7,67 @@
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body data-page="free">
-  <header class="site"><div class="wrap"></div></header>
+  <header class="site"><div class="wrap">
+    <a class="brand" href="index.html">JUBAL AUDIO</a>
+    <nav>
+      <a data-page="free" href="free.html" aria-current="page">Free</a>
+      <a data-page="install" href="install.html">Install</a>
+    </nav>
+  </div></header>
   
-    <main class="page wrap">
-      <h1>Microtrace <span style="color:var(--muted);font-size:0.6em">1.3.0</span></h1>
-      <p class="lead">An oscilloscope with layers, a live spectrum, a display filter, and meters.</p>
-      <div class="shot"><img src="img/microtrace.png" alt="Microtrace window"></div>
-      <ul><li>Waveform or Spectrum. Layers overlays several tracks; Sum adds them together.</li><li>A display filter that never changes the audio.</li><li>VU and peak meters, Freeze, Offset, and a bar-synced grid.</li></ul>
-      <div class="actions">
-        <a class="btn" href="manual-microtrace.html">Manual</a>
-        <a class="btn secondary" href="downloads/Microtrace-1.3.0-Windows-Installer.zip">Windows installer</a>
-        <a class="btn secondary" href="downloads/Microtrace-1.3.0-macOS-Installer.zip">Mac installer</a>
-        <a class="btn secondary" href="free.html">Jubal Free pack</a>
+    <main class="page wrap plugin">
+      <div class="plugin-head">
+        <div>
+          <h1>Microtrace <span class="ver">1.3.0</span></h1>
+          <p class="lead">Oscilloscope and spectrum analyzer.</p>
+        </div>
+        <div class="actions">
+          <a class="btn" href="downloads/Microtrace-1.3.0-Windows-Installer.zip">Windows</a>
+          <a class="btn" href="downloads/Microtrace-1.3.0-macOS-Installer.zip">Mac</a>
+        </div>
       </div>
+      <div class="lead-shot"><figure class="clip"><div class="shot" style="--shot-w: 860px"><video autoplay muted loop playsinline poster="img/microtrace.png" aria-label="Microtrace window" width="860" height="480"><source src="img/microtrace.webm" type="video/webm"><source src="img/microtrace.mp4" type="video/mp4"></video><img class="still" src="img/microtrace.png" alt="Microtrace window" width="860" height="480"></div><figcaption class="caption">A drum loop scrolls across the scope.</figcaption></figure></div>
+      <div class="copy"><p>Microtrace shows the waveform or the spectrum of a track. The audio itself is never filtered or delayed.</p></div>
+<div class="copy"><h2>Waveform</h2>
+<ul>
+<li>Scroll: the waveform runs from right to left.</li>
+<li>The other mode overwrites one sweep per bar, lined up with the grid.</li>
+<li>The mouse wheel zooms. Ctrl+wheel (Cmd on Mac) zooms vertically. Drag the ends of the scrollbar to zoom freely.</li>
+<li>The waveform stays when you stop. It listens while the DAW is stopped, so you can play a synth or preview a sample.</li>
+</ul></div>
+<div class="copy"><h2>Layers and Sum</h2>
+<ul>
+<li>Layers overlays every Microtrace track in one window. Click a track tab to show or hide it.</li>
+<li>Sum shows the visible layers added together as one waveform.</li>
+</ul></div>
+<section class="note-block"><div class="copy"><h2>Spectrum</h2>
+<ul>
+<li>Spectrum switches the display to a live frequency picture.</li>
+<li>In Layers, each visible track has its own line. With Sum, there is one line for all of them.</li>
+<li>Point at the spectrum to read the frequency, the note and the level.</li>
+<li>The arrow beside Spectrum opens FFT size, smoothing, speed, slope, range and held peaks.</li>
+</ul></div><div class="clips"><figure class="clip"><div class="shot" style="--shot-w: 860px"><video autoplay muted loop playsinline poster="img/microtrace-spectrum.png" aria-label="Microtrace window" width="860" height="480"><source src="img/microtrace-spectrum.webm" type="video/webm"><source src="img/microtrace-spectrum.mp4" type="video/mp4"></video><img class="still" src="img/microtrace-spectrum.png" alt="Microtrace window" width="860" height="480"></div><figcaption class="caption">The same loop as a frequency line.</figcaption></figure></div></section>
+<div class="copy"><h2>Filter, grid, offset</h2>
+<ul>
+<li>Filter: low-pass or high-pass on the displayed waveform only. The audio is never filtered.</li>
+<li>Grid: show or hide the grid. The arrow sets brightness, thickness and colour.</li>
+<li>Offset slides a track's waveform by samples, to line it up when something else adds latency. It never changes the audio.</li>
+</ul></div>
+<div class="copy"><h2>Meters and Freeze</h2>
+<ul>
+<li>VU and peak meters measure what the scope shows.</li>
+<li>Freeze pauses recording so you can inspect the history.</li>
+</ul></div>
     </main>
   
-  <footer class="site"><div class="wrap"></div></footer>
+  <footer class="site"><div class="wrap">
+    <nav>
+      <a href="changelog.html">Changelog</a>
+      <a href="credits.html">Credits</a>
+      <a href="contact.html">Contact</a>
+      <a href="eula.html">Licence</a>
+    </nav>
+  </div></footer>
   <script src="js/site.js"></script>
 </body>
 </html>
